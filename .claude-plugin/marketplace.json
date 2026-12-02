@@ -1,0 +1,11 @@
+{
+  "name": "pdf2md",
+  "owner": { "name": "seongWan03" },
+  "plugins": [
+    {
+      "name": "pdf2md",
+      "source": "./",
+      "description": "Convert PDF files to Markdown"
+    }
+  ]
+}
