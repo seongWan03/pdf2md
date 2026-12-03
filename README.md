@@ -41,18 +41,18 @@ cp -r pdf2md/skills/pdf2md ~/.claude/skills/
 저장소를 clone한 뒤 루트의 `pdf2md.bat`(Windows) 또는 `pdf2md.sh`(Linux/macOS)를 실행한다.
 
 ```
-pdf2md -F|--file <PDF 파일> [-L|--locate <md 저장 폴더>] [--images]
+pdf2md <PDF 파일> [-o|--output <md 저장 폴더>] [--images]
 ```
 
-- `-L`을 생략하면 PDF와 같은 폴더에 `<이름>.md`로 저장한다. 폴더가 없으면 만든다.
+- `-o`를 생략하면 PDF와 같은 폴더에 `<이름>.md`로 저장한다. 폴더가 없으면 만든다.
 - `--images`는 이미지를 `<저장 폴더>/<이름>_images/`에 추출한다.
 
 ```bat
-pdf2md.bat -F report.pdf -L C:\docs\md
+pdf2md.bat report.pdf -o C:\docs\md
 ```
 
 ```bash
-./pdf2md.sh --file report.pdf --locate ~/docs/md
+./pdf2md.sh report.pdf -o ~/docs/md
 ```
 
 [uv](https://docs.astral.sh/uv/)가 설치되어 있으면 의존성이 자동 설치된다. uv가 없으면 Python 3.10+와 `pip install pymupdf4llm`이 필요하다. 어디서나 부르려면 저장소 폴더를 `PATH`에 추가한다 (Windows는 `pdf2md`, Linux는 `pdf2md.sh`).

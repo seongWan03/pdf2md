@@ -3,7 +3,7 @@
 # requires-python = ">=3.10"
 # dependencies = ["pymupdf4llm>=0.0.17"]
 # ///
-"""Convert a PDF to Markdown. Usage: pdf2md.py -F input.pdf [-L output_dir] [--images]"""
+"""Convert a PDF to Markdown. Usage: pdf2md.py input.pdf [-o output_dir] [--images]"""
 import argparse
 import sys
 from pathlib import Path
@@ -17,15 +17,15 @@ except ImportError:
 
 def main() -> int:
     p = argparse.ArgumentParser(prog="pdf2md", description="Convert PDF to Markdown")
-    p.add_argument("-F", "--file", type=Path, required=True, help="input PDF file")
-    p.add_argument("-L", "--locate", type=Path, help="directory to save the .md file (default: same as the PDF)")
+    p.add_argument("file", type=Path, help="input PDF file")
+    p.add_argument("-o", "--output", type=Path, help="directory to save the .md file (default: same as the PDF)")
     p.add_argument("--images", action="store_true", help="also extract images to <name>_images/")
     a = p.parse_args()
 
     if not a.file.is_file():
         sys.exit(f"error: not a file: {a.file}")
 
-    out_dir = a.locate or a.file.parent
+    out_dir = a.output or a.file.parent
     out_dir.mkdir(parents=True, exist_ok=True)
     out = out_dir / f"{a.file.stem}.md"
 
