@@ -1,6 +1,7 @@
 ---
 name: pdf2md
 description: Convert PDF files to Markdown (headings, lists, tables, optional images). Use when the user wants to read, summarize, extract, or convert the contents of a .pdf file, or asks for a PDF as Markdown.
+license: AGPL-3.0-only
 ---
 
 # pdf2md

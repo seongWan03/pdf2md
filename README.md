@@ -12,7 +12,7 @@ PDF 파일을 Markdown으로 변환하는 AI 에이전트 스킬. [Agent Skills]
 npx skills add seongWan03/pdf2md
 ```
 
-설치할 에이전트를 묻는다. 저장소가 private이므로 GitHub 인증(`gh auth login`)이 되어 있어야 한다.
+설치할 에이전트를 묻는다.
 
 ### Claude Code (플러그인)
 
@@ -56,3 +56,7 @@ pdf2md.bat report.pdf -o C:\docs\md
 ```
 
 [uv](https://docs.astral.sh/uv/)가 설치되어 있으면 의존성이 자동 설치된다. uv가 없으면 Python 3.10+와 `pip install pymupdf`이 필요하다. 어디서나 부르려면 저장소 폴더를 `PATH`에 추가한다 (Windows는 `pdf2md`, Linux는 `pdf2md.sh`).
+
+## 라이선스
+
+[AGPL-3.0](LICENSE). 변환에 사용하는 PyMuPDF가 AGPL-3.0(또는 Artifex 상용 라이선스)이므로 이 프로젝트도 같은 라이선스를 따른다.

@@ -3,5 +3,6 @@
   "version": "0.1.0",
   "description": "Convert PDF files to Markdown",
   "author": { "name": "seongWan03" },
-  "repository": "https://github.com/seongWan03/pdf2md"
+  "repository": "https://github.com/seongWan03/pdf2md",
+  "license": "AGPL-3.0-only"
 }
