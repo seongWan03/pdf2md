@@ -1,7 +1,7 @@
-#!/usr/bin/env -S uv run --script
+#!/usr/bin/env -S uv run --no-config --script
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["pymupdf4llm>=0.0.17"]
+# dependencies = ["pymupdf>=2.2"]  # ships the pymupdf4llm module since 2.x
 # ///
 """Convert a PDF to Markdown. Usage: pdf2md.py input.pdf [-o output_dir] [--images]"""
 import argparse
@@ -12,7 +12,7 @@ try:
     import pymupdf
     import pymupdf4llm
 except ImportError:
-    sys.exit("error: pymupdf4llm not installed. Install uv (recommended) or run: pip install pymupdf4llm")
+    sys.exit("error: pymupdf>=2.2 not installed. Install uv (recommended) or run: pip install pymupdf")
 
 
 def main() -> int:

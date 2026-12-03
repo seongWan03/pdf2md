@@ -2,7 +2,7 @@
 
 PDF 파일을 Markdown으로 변환하는 AI 에이전트 스킬. [Agent Skills](https://agentskills.io) 표준(`SKILL.md`)을 따르므로 Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, OpenCode 등 스킬을 지원하는 대부분의 도구에 설치할 수 있다.
 
-변환은 [`pymupdf4llm`](https://pypi.org/project/pymupdf4llm/)으로 한다 (제목, 목록, 표, 이미지 추출 지원, OCR 미지원).
+변환은 [PyMuPDF](https://pypi.org/project/PyMuPDF/)(`pymupdf4llm`)로 한다 (제목, 목록, 표, 이미지 추출 지원, OCR 미지원).
 
 ## 설치
 
@@ -55,4 +55,4 @@ pdf2md.bat report.pdf -o C:\docs\md
 ./pdf2md.sh report.pdf -o ~/docs/md
 ```
 
-[uv](https://docs.astral.sh/uv/)가 설치되어 있으면 의존성이 자동 설치된다. uv가 없으면 Python 3.10+와 `pip install pymupdf4llm`이 필요하다. 어디서나 부르려면 저장소 폴더를 `PATH`에 추가한다 (Windows는 `pdf2md`, Linux는 `pdf2md.sh`).
+[uv](https://docs.astral.sh/uv/)가 설치되어 있으면 의존성이 자동 설치된다. uv가 없으면 Python 3.10+와 `pip install pymupdf`이 필요하다. 어디서나 부르려면 저장소 폴더를 `PATH`에 추가한다 (Windows는 `pdf2md`, Linux는 `pdf2md.sh`).
