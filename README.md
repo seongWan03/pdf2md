@@ -6,6 +6,15 @@ PDF 파일을 Markdown으로 변환하는 AI 에이전트 스킬. [Agent Skills]
 
 ## 설치
 
+### CLI (npm)
+
+```bash
+npm install -g @ang.songjwa/pdf2md
+pdf2md report.pdf -o ./md
+```
+
+설치 없이 `npx @ang.songjwa/pdf2md report.pdf -o ./md`로도 실행할 수 있다. Node.js 18+와 [uv](https://docs.astral.sh/uv/)(또는 Python 3.10+ + `pip install pymupdf`)가 필요하다. `pip install pymupdf`를 쓸 경우 Windows는 `python`, Linux/macOS는 `python3`를 찾는다.
+
 ### 아무 에이전트 (skills CLI)
 
 ```bash
