@@ -1,5 +1,6 @@
 {
   "name": "@ang.songjwa/pdf2md",
+  "private": true,
   "version": "0.1.0",
   "description": "Convert PDF files to Markdown (CLI + AI agent skill)",
   "bin": { "pdf2md": "bin/pdf2md.js" },
