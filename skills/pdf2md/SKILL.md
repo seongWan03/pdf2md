@@ -12,17 +12,16 @@ Convert a PDF to Markdown with the bundled script (uses `pymupdf4llm`).
 Preferred (uv installs the dependency automatically):
 
 ```bash
-uv run scripts/pdf2md.py input.pdf                # writes input.md next to the PDF
-uv run scripts/pdf2md.py input.pdf -o out.md      # custom output path
-uv run scripts/pdf2md.py input.pdf -o -           # print to stdout
-uv run scripts/pdf2md.py input.pdf --images       # also extract images to <out>_images/
+uv run scripts/pdf2md.py -F input.pdf                 # writes input.md next to the PDF
+uv run scripts/pdf2md.py -F input.pdf -L out_dir      # writes out_dir/input.md
+uv run scripts/pdf2md.py -F input.pdf --images        # also extract images to input_images/
 ```
 
 Without uv:
 
 ```bash
 pip install pymupdf4llm
-python scripts/pdf2md.py input.pdf
+python scripts/pdf2md.py -F input.pdf
 ```
 
 `scripts/` is relative to this skill's directory; resolve it to an absolute path before running.
